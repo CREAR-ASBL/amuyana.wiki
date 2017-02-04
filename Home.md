@@ -2,5 +2,8 @@ In this wiki I explain how the application works from the source point of view. 
 
 I do not address the question of semantics, i.e. what a "Disjunction" or a "Conjunction" actually mean from a scientific point of view. For that I invite you to visit my [website](https://sites.google.com/site/ayarportugal/).
 
+I apologize in advance for my English, you might find a lot of "bugs".
+
+# General structure
 In release 1.1 Amuyaña is divided in three packages:
-- ´amuyaña´ 
+- `amuyaña`: Contains classes related to the notions of the logic of the contradictory, for example the actualization (A.class), the potentialization (P.class) and the contradictory (T.class). Most of these classes only contain basic fields and methods.
