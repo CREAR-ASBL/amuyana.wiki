@@ -7,5 +7,7 @@ I apologize in advance for my English, you might find a lot of "bugs".
 # General structure
 In release 1.1 Amuyaña is divided in three packages:
 - **amuyaña**: Contains classes related to the notions of the logic of the contradictory, for example the actualization (A.class), the potentialization (P.class) and the contradictory (T.class). Most of these classes only contain basic fields and methods.
+
 - **ñ**: This package contains mainly the GUI JFrames (GUI, GUI_Subcons, GUI_Acerca and GUI_Visualize), but it also contains Ñ.class which is special because it handles the information between the amuyaña package and the GUI.
-- 
+
+- j
