@@ -8,6 +8,10 @@ I apologize in advance for my English, you might find a lot of "bugs".
 In release 1.1 Amuyaña is divided in three packages:
 - **amuyaña**: Contains classes related to the notions of the logic of the contradictory, for example the actualization (A.class), the potentialization (P.class) and the contradictory (T.class). Most of these classes only contain basic fields and methods.
 
-- **ñ**: This package contains mainly the GUI JFrames (GUI, GUI_Subcons, GUI_Acerca and GUI_Visualize), but it also contains Ñ.class which is special because it handles the information between the amuyaña package and the GUI.
+- **ñ**: This package contains mainly the GUI JFrames (GUI, GUI_Subcons, GUI_Acerca and GUI_Visualize), but it also contains Ñ.class which is special because it handles the information between the amuyaña package and the GUI. This package contains a folder named _resources_ which contains the images used in the application.
 
-- j
+- **tabulator**: This packages contains the classes that generate the actual Tables of deduction.
+
+# External sources
+In release 1.1 Amuyaña uses three external classes:
+- **[gson](https://github.com/google/gson)** . d
