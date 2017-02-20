@@ -74,29 +74,18 @@ The GUI  (all swing components: panels, buttons, text fields, etc.) is initializ
 
 From now on we expect some actions from the user. The first options are:
 
-- Open an existing Amuyaña document (Archivo &rarr; Abrir)
-- Start a new Amuyaña document (Archivo &rarr; Nuevo documento Amuyaña)
+- [Open an existing Amuyaña document](https://github.com/CREAR-ASBL/amuyana/wiki/Opening-an-Amuya%C3%B1a-document)
+- [Start a new Amuyaña document](https://github.com/CREAR-ASBL/amuyana/wiki/Starting-a-new-Amuya%C3%B1a-document)
 
-Once there exists an instance of the Amuyaña class, the user has two general options:
+Once there's an instance of the Amuyaña class, the user has two general options:
 
-- Edit the ToD
-- Visualize the ToD
+- [Edit the ToD](https://github.com/CREAR-ASBL/amuyana/wiki/Editing-the-ToD)
+- [Visualize the ToD](https://github.com/CREAR-ASBL/amuyana/wiki/Viualizing-the-ToD)
 
 In future versions it will be possible to use Amuyaña to collect statistics.
 
 When the user has finished, he can:
 
-- Save the data in an Amuyaña document in his disk
-- Export the ToD in multiple formats
+- [Save the data in an Amuyaña document (in his disk)](https://github.com/CREAR-ASBL/amuyana/wiki/Saving-an-Amuya%C3%B1a-document)
+- [Export the ToD in multiple formats (in his disk)](https://github.com/CREAR-ASBL/amuyana/wiki/Exporting-the-ToD)
 - Close the application
-
-## Opening an Amuyaña document
-Class Ñ handles this options. To open and save it uses GSON, which is a very simple library to serialize and deserialize java objects into json representation. So what's actually being saved or opened are the members of Amuyaña.class, because this class is at the top of the hierarchy in package amuyaña.
-
-## Saving an Amuyaña document
-
-    // In ñ.Ñ.class
-    Gson gson = new GsonBuilder().setPrettyPrinting().create();
-    Writer writer = new FileWriter(file) {
-        gson.toJson(amuyaña, writer);
-    }
