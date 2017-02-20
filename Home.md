@@ -45,11 +45,58 @@ You'll need the GSON library at compilation. The two classes are already in the 
 If you are using NetBeans, the easiest way to import GSON is: right click in "Libraries" in the Projects tab (Menu &rarr; Window &rarr; Projects), click on "Add JAR/Folder" and then select *gson-2.8.0.jar*.
 
 # General flow
-As soon as the code is executed, the public static void main method is called. It only contains this line of code:
+As soon as the code is executed, the public static void main method is called in Amuyaña.class. It only contains this line of code:
 
-    ñ.Ñ.newÑ(args);
+    // In amuyaña.Amuyaña.class
+    public static void main(String[] args) {
+        ñ.Ñ.newÑ(args);
+    }
 
-The newÑ method in the abstract class Ñ initializes the graphical user interface, which is an implementation of Swing components. 
+The class Ñ is abstract, it's located in the ñ package. The static method _newÑ()_ in Ñ.class initializes GUI.class, which uses Swing components to create the UI, i.e. it extends javax.swing.JFrame:
 
+    // In ñ.Ñ.class
+    static public void newÑ(String[] args) {
+        GUI.main(args);
+    }
 
-At execution the main method 
+At this point, the parser will enter the constructor of the GUI class:
+
+    // In ñ.GUI.class
+    GUI() {
+        initComponents();
+        myInitComponents();
+        setIcon();
+    }
+
+This JFrame (GUI.class) has been built using the NetBeans editor, so only Event Listeners are of interest in this class and some methods at the very end of the code.
+
+The GUI  (all swing components: panels, buttons, text fields, etc.) is initialized by the _initComponents()_ method. The _myInitComponents()_ method does some details and the _setIcon()_ method sets the icon of the window.
+
+From now on we expect some actions from the user. The first options are:
+
+- Open an existing Amuyaña document (Archivo &rarr; Abrir)
+- Start a new Amuyaña document (Archivo &rarr; Nuevo documento Amuyaña)
+
+Once there exists an instance of the Amuyaña class, the user has two general options:
+
+- Edit the ToD
+- Visualize the ToD
+
+In future versions it will be possible to use Amuyaña to collect statistics.
+
+When the user has finished, he can:
+
+- Save the data in an Amuyaña document in his disk
+- Export the ToD in multiple formats
+- Close the application
+
+## Opening an Amuyaña document
+Class Ñ handles this options. To open and save it uses GSON, which is a very simple library to serialize and deserialize java objects into json representation. So what's actually being saved or opened are the members of Amuyaña.class, because this class is at the top of the hierarchy in package amuyaña.
+
+## Saving an Amuyaña document
+
+    // In ñ.Ñ.class
+    Gson gson = new GsonBuilder().setPrettyPrinting().create();
+    Writer writer = new FileWriter(file) {
+        gson.toJson(amuyaña, writer);
+    }
