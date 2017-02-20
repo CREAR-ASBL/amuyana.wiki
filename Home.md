@@ -13,7 +13,7 @@ The last important thing to mention (probably the "signature" of the logic of th
 
 This simple relation between the main objects of Amuyaña can be illustrated as follows:
 
-![general structure of Amuyaña](https://www.dropbox.com/s/ip2t845r14yns9g/general_structure.gif)
+![general structure of Amuyaña](https://dl.dropboxusercontent.com/content_link/8o69hlDIwV2QLqdbidBhuDOL75Y3CHIqTmW0gYRHHSwjIAoyyN4e9jpBr0wMeOEe/file?dl=0&duc_id=eXjS2WODY9Y36uRa25rXPyL6CUqAwWHwd5MmJAMSDWvZxU70LQjukzwHQuxy3zXt&raw=1&size=1280x960&size_mode=3)
 
 ## Packages
 Amuyaña is divided in three packages:
