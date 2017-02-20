@@ -88,4 +88,9 @@ When the user has finished, he can:
 
 - [Save the data in an Amuyaña document (in his disk)](https://github.com/CREAR-ASBL/amuyana/wiki/Saving-an-Amuya%C3%B1a-document)
 - [Export the ToD in multiple formats (in his disk)](https://github.com/CREAR-ASBL/amuyana/wiki/Exporting-the-ToD)
-- Close the application
+- [Close the application](https://github.com/CREAR-ASBL/amuyana/wiki/Closing-Amuya%C3%B1a)
+
+In future versions it will be possible to save the data on a server and create collectively ToD's.
+
+# Contribute
+We need help to migrate to JavaFX, can you help? Please contact the person at charge of the Amuyaña project : ayarportugal@gmail.com
