@@ -17,11 +17,11 @@ This simple relation between the main objects of Amuyaña can be illustrated as 
 
 ## Packages
 Amuyaña is divided in three packages:
-- **_amuyaña_**: This package contains the objects of the main structure (shown in the diagram above), so these are classes that represent the notions of the logic of the contradictory
+- **amuyaña**: This package contains the objects of the main structure (shown in the diagram above), so these are classes that represent the notions of the logic of the contradictory
 
 - **ñ**: This package contains the Swing JFrames (the UI) and the "special" class Ñ.class (will be called Operations.class when we migrate to JavaFX) which handles the information between the amuyaña package and the UI. This package contains a folder named _resources_ which contains the images used in the application
 
-- **tabulator**: Classes that generate the actual Tables of deductions
+- **tabulator**: This package contains the classes that generate the visual representations of the Tables of deductions to be either shown in the UI or exported in any allowed format (.jpg, .gif, .png, .tex, .html or .odt). As in version 1.3 the last two have not been implemented yet
 
 ## External sources
 Amuyaña borrows one library and two classes:
@@ -29,7 +29,14 @@ Amuyaña borrows one library and two classes:
 - **[AlphaContainer.java](https://tips4java.wordpress.com/2009/05/31/backgrounds-with-transparency/)** in tabulator container: used to make JPanels transparent. This is temporary since we will migrate from Swing to JavaFX
 - **[ScreenImage.java](https://tips4java.wordpress.com/2008/10/13/screen-image/)**: Used to export to the disk a screen capture of the created JPanels that contain the Tables of Deductions, in common formats (gif, jpg, png...).
 
+You'll need the GSON library at compilation. The two classes are already in the tabulator and ñ packages respectively.
+
+If you are using NetBeans, the easiest way to import GSON is: right click in "Libraries" in the Projects tab (Menu &rarr; Window &rarr; Projects), click on "Add JAR/Folder" and then select *gson-2.8.0.jar*.
+
 # General flow
+As soon as the code is executed, the public static void main method is called. It only contains this line of code:
+    ñ.Ñ.newÑ(args);
+The newÑ method in the abstract class Ñ initializes the graphical user interface, which is an implementation of Swing components. 
 
 
 At execution the main method 
