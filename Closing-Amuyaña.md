@@ -1,7 +1,7 @@
 The defaultCloseOperation is DO_NOTHING because if the user clicks the cross to close the window we want him to make sure he has saved the data, so when he does that this method is called:
 
     // In ñ.GUI
-    private void formWindowClosing(java.awt.event.WindowEvent evt) {                                   
+    private void formWindowClosing(java.awt.event.WindowEvent evt) {
         if (Ñ.isModified()) ñm_Exit.doClick();
         else if (!Ñ.isModified()) System.exit(0);
     }
