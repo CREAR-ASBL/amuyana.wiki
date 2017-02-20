@@ -1,4 +1,4 @@
-In this wiki I explain how the application works from the source point of view: the internal structure of Amuyaña and the structure of its classes, how they communicate and how a Table of deductions (ToD) is created.
+This wiki explains the application from the source point of view: the internal structure of Amuyaña and the structure of its classes, how they communicate and how a Table of deductions (ToD) is created.
 
 I do not address the question of semantics, i.e. what a "Disjunction" or a "Conjunction" actually mean from the point of view of the logic of the contradictory. For that please visit this [site](https://sites.google.com/site/ayarportugal/logica-dinamica-de-lo-contradictorio/).
 
@@ -11,7 +11,9 @@ The members of Amuyaña are disjunctions (instances of Disjunction.class), which
 
 The last important thing to mention (probably the "signature" of the logic of the contradictory) is that each instance of the three subconjunctions (Positive, Negative and Symmetric) has two members that belong to the "logical value classes" that are the same members of the Phenomenon class, in this order: a positive instance has the 'A' instance that belong to the first phenomenon and the 'P' instance of the second phenomenon; the negative instance has the 'A' instance that belong to the second phenomenon and the 'A' instance of the first, and finally the symmetric instance has the 'T' values of both phenomena.
 
-This relation between the objects as instances of one another can be illustrated as follows:
+This simple relation between the main objects of Amuyaña can be illustrated as follows:
+
+![general structure of Amuyaña](https://sites.google.com/site/ayarportugal/amuyana/github-sources/general_structure.gif?attredirects=0)
 
 ## Packages
 Amuyaña is divided in three packages:
