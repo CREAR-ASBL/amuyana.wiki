@@ -1,8 +1,10 @@
-This wiki explains the program Amuyaña from its source code point of view: the internal structure of Amuyaña and the structure of its classes, how they communicate and how a Table of deductions (ToD) is created.
+Amuyaña is a program that generates Tables of deductions (ToD). A ToD is a "conceptual tool" used in the Logic of the contradictory or Logic of contradictions (LoC).
 
-We chose the Object Oriented language Java because it is very general in the sense that anything can be considered an Object, including the notions of the logic of the contradictory, such as an _element, phenomenon or logical event_, a _contradictional conjunction_,  a _contradictional disjunction_ or the  reality-values (in contrast to the truth-values in the classical logic), the _actualization_, _potentialization_ and _Third value_, _T state_ or the _contradiction_ value.
+This wiki explains the program Amuyaña from its source code point of view: the internal structure of Amuyaña and the structure of its classes, how they communicate and how a Table of deductions is created. The question of semantics is not addressed here, i.e. what a "Disjunction" or a "Conjunction" mean from the point of view of the logic of the contradictory. If you want to know more about the LoC or the ToD visit this [site](https://sites.google.com/site/ayarportugal/logica-dinamica-de-lo-contradictorio/) (in spanish only at the moment).
 
-I do not address the question of semantics, i.e. what a "Disjunction" or a "Conjunction" actually mean from the point of view of the logic of the contradictory. For that please visit this [site](https://sites.google.com/site/ayarportugal/logica-dinamica-de-lo-contradictorio/) (in spanish only at the moment).
+We chose the Object Oriented language Java because it is very popular (so very well documented and easy to use) and also it's very general in the sense that anything can be considered an Object, including the notions of the logic of the contradictory, such as an _element_, _phenomenon_ or _logical event_, a _contradictional conjunction_,  a _contradictional disjunction_ or the reality-values (in contrast to the truth-values in the classical logic): the _actualization_, _potentialization_ and the value that signifies a contradiction which is called _T value_ in reference to the fact that in the logic of the contradictory the contradiction is a Third value instead of just two as in the classical True or False logic. Java was a logical choice.
+
+The most important thing to know about the **LoC** in order to understand the general structure of Amuyaña is an "axiom" from the logic of the con 
 
 I apologize in advance for my English, you might find a lot of "linguistic bugs".
 
