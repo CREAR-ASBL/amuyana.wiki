@@ -1,0 +1,1 @@
+Class Ñ handles this options. To open and save it uses GSON, which is a very simple library to serialize and deserialize java objects into json representation. So what's actually being saved or opened are the members of Amuyaña.class, because this class is at the top of the hierarchy in package amuyaña.
