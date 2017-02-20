@@ -11,7 +11,7 @@ _To every element (phenomenon or logical event) there is always an anti-element 
 
 The Amuyaña tutorials can help you understand and apply this fundamental postulate of the LoC through real examples. It might be a good idea to start there before trying to understand the Amuyaña code. Nevertheless if you want to start here (which is possible), this postulate is precisely translated in the general structure of Amuyaña (more precisely the amuyaña package) illustrated in the diagram below. The element and anti-element are instances of the Phenomenon.class (called that way to avoid confusion with "element" in Java language). Each phenomenon has three possible states, i.e. three fields of type A, P and T (objects of A.class, P.class and T.class respectively). Since the Postulate indicates that one element is always associated with an anti-element, this relation (referred as the _fundamental link_ in the LoC) translates into the Conjunction.class, since each instance of this class has two fields of type Phenomenon (one for each antagonist element) and creates the combinations between elements and states in such a way that they satisfy the fundamental principle. As we will see below in more detail, the Conjunction.class does that by calling three other classes (Positive, Negative and Symmetric) which signify respectively the _positive contradictional conjunction_, the _negative contradictional conjunction_ and the _symmetric_ or _contradictorial conjunction_ from the LoC. Each one of these three classes then holds the specific phenomena's values that are needed to recreate the _contradictional disjunction_:
 
-![functional disjunction](https://photos-1.dropbox.com/t/2/AABvMym1cV76DDi0i1eD9iOostEU6VKwRpaMsD-0ovl7CQ/12/14982718/png/32x32/3/1487628000/0/2/functional_disjunction.png/EMWakwsYjM8LIAcoBw/QjgX3u3rEPZGKHbHR8elimmIHNMgZ6ITIM15sPF3Qmk?dl=0&size=1280x960&size_mode=3)
+![functional disjunction](http://1201.nccdn.net/4_2/000/000/03f/ac7/functional_disjunction.png)
 
 # General informations
 So Amuyaña creates/designs/generates Tables of Deductions. What is a ToD? Well, in Amuyaña, a ToD is precisely an instance of the Amuyaña.class, and since the _contradictional disjunctions_ are what "populates" a ToD, the members of the Amuyaña.class are instances of Disjunction.class.
@@ -22,7 +22,7 @@ The last important thing to mention (probably the "signature" of the logic of th
 
 This simple relation between the main objects of Amuyaña can be illustrated as follows:
 
-![general structure of Amuyaña](https://dl.dropboxusercontent.com/content_link/DG4wXYyuGp2FPiT8XGllyTYlNJLgEQARxSTtoUUNwFXCkOPMI0sBN6GZmwjfIN5C/file?dl=0&duc_id=p4XXvSBv8VcMt0QEkPy2OXOYgl1cjw2VkSPouMvkdG02vyzsu4fVn500An0uYqf4&raw=1&size=1024x768&size_mode=3)
+![general structure of Amuyaña](http://1201.nccdn.net/4_2/000/000/03f/ac7/general_structure.gif)
 
 All these classes are in the amuyaña package.
 
