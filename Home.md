@@ -22,7 +22,8 @@ The last important thing to mention (probably the "signature" of the logic of th
 
 This simple relation between the main objects of Amuyaña can be illustrated as follows:
 
-![general structure of Amuyaña](https://dl.dropboxusercontent.com/content_link/8o69hlDIwV2QLqdbidBhuDOL75Y3CHIqTmW0gYRHHSwjIAoyyN4e9jpBr0wMeOEe/file?dl=0&duc_id=eXjS2WODY9Y36uRa25rXPyL6CUqAwWHwd5MmJAMSDWvZxU70LQjukzwHQuxy3zXt&raw=1&size=1280x960&size_mode=3)
+![general structure of Amuyaña](https://dl.dropboxusercontent.com/content_link/DG4wXYyuGp2FPiT8XGllyTYlNJLgEQARxSTtoUUNwFXCkOPMI0sBN6GZmwjfIN5C/file?dl=0&duc_id=p4XXvSBv8VcMt0QEkPy2OXOYgl1cjw2VkSPouMvkdG02vyzsu4fVn500An0uYqf4&raw=1&size=1024x768&size_mode=3)
+
 
 ## Packages
 Amuyaña is divided in three packages:
