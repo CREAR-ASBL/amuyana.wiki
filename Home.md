@@ -24,10 +24,11 @@ This simple relation between the main objects of Amuyaña can be illustrated as 
 
 ![general structure of Amuyaña](https://dl.dropboxusercontent.com/content_link/DG4wXYyuGp2FPiT8XGllyTYlNJLgEQARxSTtoUUNwFXCkOPMI0sBN6GZmwjfIN5C/file?dl=0&duc_id=p4XXvSBv8VcMt0QEkPy2OXOYgl1cjw2VkSPouMvkdG02vyzsu4fVn500An0uYqf4&raw=1&size=1024x768&size_mode=3)
 
+All these classes are in the amuyaña package.
 
 ## Packages
 Amuyaña is divided in three packages:
-- **amuyaña**: This package contains the objects of the main structure (shown in the diagram above), so these are classes that represent the notions of the logic of the contradictory
+- **amuyaña**: This package contains the objects of the main structure (shown in the diagram above), so these are the classes that represent the notions of the logic of the contradictory
 
 - **ñ**: This package contains the Swing JFrames (the UI) and the "special" class Ñ.class (will be called Operations.class when we migrate to JavaFX) which handles the information between the amuyaña package and the UI. This package contains a folder named _resources_ which contains the images used in the application
 
@@ -45,7 +46,9 @@ If you are using NetBeans, the easiest way to import GSON is: right click in "Li
 
 # General flow
 As soon as the code is executed, the public static void main method is called. It only contains this line of code:
+
     ñ.Ñ.newÑ(args);
+
 The newÑ method in the abstract class Ñ initializes the graphical user interface, which is an implementation of Swing components. 
 
 
