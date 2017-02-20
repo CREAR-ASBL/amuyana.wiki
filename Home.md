@@ -1,6 +1,6 @@
 This wiki explains the application from the source point of view: the internal structure of Amuyaña and the structure of its classes, how they communicate and how a Table of deductions (ToD) is created.
 
-I do not address the question of semantics, i.e. what a "Disjunction" or a "Conjunction" actually mean from the point of view of the logic of the contradictory. For that please visit this [site](https://sites.google.com/site/ayarportugal/logica-dinamica-de-lo-contradictorio/).
+I do not address the question of semantics, i.e. what a "Disjunction" or a "Conjunction" actually mean from the point of view of the logic of the contradictory. For that please visit this [site](https://sites.google.com/site/ayarportugal/logica-dinamica-de-lo-contradictorio/) (in spanish only at the moment).
 
 I apologize in advance for my English, you might find a lot of "linguistic bugs".
 
@@ -17,9 +17,9 @@ This simple relation between the main objects of Amuyaña can be illustrated as 
 
 ## Packages
 Amuyaña is divided in three packages:
-- **amuyaña**: Classes related to the notions of the logic of the contradictory
+- **_amuyaña_**: This package contains the objects of the main structure (shown in the diagram above), so these are classes that represent the notions of the logic of the contradictory
 
-- **ñ**: This package contains mainly the Swing JFrames and the class Ñ.class which handles the information between the amuyaña package and the UI. This package contains a folder named _resources_ which contains the images used in the application
+- **ñ**: This package contains the Swing JFrames (the UI) and the "special" class Ñ.class (will be called Operations.class when we migrate to JavaFX) which handles the information between the amuyaña package and the UI. This package contains a folder named _resources_ which contains the images used in the application
 
 - **tabulator**: Classes that generate the actual Tables of deductions
 
