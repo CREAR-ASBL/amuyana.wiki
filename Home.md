@@ -1,4 +1,6 @@
-This wiki explains the application from the source point of view: the internal structure of Amuyaña and the structure of its classes, how they communicate and how a Table of deductions (ToD) is created.
+This wiki explains the program Amuyaña from its source code point of view: the internal structure of Amuyaña and the structure of its classes, how they communicate and how a Table of deductions (ToD) is created.
+
+We chose the Object Oriented language Java because it is very general in the sense that anything can be considered an Object, including the notions of the logic of the contradictory, such as an _element, phenomenon or logical event_, a _contradictional conjunction_,  a _contradictional disjunction_ or the  reality-values (in contrast to the truth-values in the classical logic), the _actualization_, _potentialization_ and _Third value_, _T state_ or the _contradiction_ value.
 
 I do not address the question of semantics, i.e. what a "Disjunction" or a "Conjunction" actually mean from the point of view of the logic of the contradictory. For that please visit this [site](https://sites.google.com/site/ayarportugal/logica-dinamica-de-lo-contradictorio/) (in spanish only at the moment).
 
