@@ -22,7 +22,7 @@ The last important thing to mention (probably the "signature" of the logic of th
 
 This simple relation between the main objects of Amuyaña can be illustrated as follows:
 
-![general structure of Amuyaña](https://sites.google.com/site/ayarportugal/amuyana/github-sources/general_structure.gif)
+![general structure of Amuyaña](http://1201.nccdn.net/4_2/000/000/03f/ac7/general_structure.gif)
 
 All these classes are in the amuyaña package.
 
