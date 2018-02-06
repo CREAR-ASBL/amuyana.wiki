@@ -1,3 +1,3 @@
 **Links**
 
-[Amuyaña website](https://sites.google.com/view/amuyana/)
+[Amuyaña website](http://amuyaña.com)
